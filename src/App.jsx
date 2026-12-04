@@ -213,8 +213,14 @@ function Contact({ c }) {
           <span>Sri Lanka</span>
         </div>
         <div className="social-links" aria-label="Social media">
-          <a href={CONTACT.tiktokLink} target="_blank" rel="noopener noreferrer">TikTok</a>
-          <a href={CONTACT.facebookLink} target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a className="social-tiktok" href={CONTACT.tiktokLink} target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 7.1a7.1 7.1 0 0 1-4.3-1.5v8.1a6.1 6.1 0 1 1-5.3-6.1v3.4a2.8 2.8 0 1 0 2 2.7V2h3.3c.2 2.1 1.8 3.8 4.3 4v1.1Z" /></svg>
+            <span>TikTok</span><span className="social-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a className="social-facebook" href={CONTACT.facebookLink} target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6a22 22 0 0 0-2.5-.1c-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8h3.4Z" /></svg>
+            <span>Facebook</span><span className="social-arrow" aria-hidden="true">↗</span>
+          </a>
         </div>
         <div className="actions center">
           <a className="btn btn-wa" href={waLink("Hello Shalina, I would like to discuss a professional programme.")} target="_blank" rel="noreferrer"><WaIcon /> {c.contact.wa}</a>
