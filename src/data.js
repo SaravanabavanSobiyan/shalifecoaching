@@ -55,8 +55,6 @@ export const copy = {
     },
     certifications: [
       "NLP Master & Supreme Master",
-      "NLP Practitioner",
-      "CBT Practitioner",
       "Certified Master Trainer",
       "Certificate in Training and Development",
       "Enneagram Training",
