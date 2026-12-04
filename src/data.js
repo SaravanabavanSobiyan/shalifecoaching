@@ -5,6 +5,8 @@ export const CONTACT = {
   whatsappNumber: "94742702752",
   email: "pathimashalina013@gmail.com",
   channelLink: "https://whatsapp.com/channel/0029Vb70BtKADTOEGTlZcH1K",
+  tiktokLink: "https://www.tiktok.com/@jpshalina05?_r=1&_t=ZS-9BwOKuCr4mv",
+  facebookLink: "https://www.facebook.com/share/1EEgkR95zV/?mibextid=wwXIfr",
   name: "J.P. Shalina",
 };
 

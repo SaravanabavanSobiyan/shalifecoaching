@@ -212,6 +212,10 @@ function Contact({ c }) {
           <a href={`tel:${CONTACT.phoneTel}`}>{CONTACT.phoneDisplay}</a>
           <span>Sri Lanka</span>
         </div>
+        <div className="social-links" aria-label="Social media">
+          <a href={CONTACT.tiktokLink} target="_blank" rel="noopener noreferrer">TikTok</a>
+          <a href={CONTACT.facebookLink} target="_blank" rel="noopener noreferrer">Facebook</a>
+        </div>
         <div className="actions center">
           <a className="btn btn-wa" href={waLink("Hello Shalina, I would like to discuss a professional programme.")} target="_blank" rel="noreferrer"><WaIcon /> {c.contact.wa}</a>
           <a className="btn btn-light" href={`tel:${CONTACT.phoneTel}`}>{c.contact.call} {CONTACT.phoneDisplay}</a>
